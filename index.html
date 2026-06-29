@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎨 Kids Math Magic Planet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container-wrapper">
+        
+        <!-- SCREEN 1: ULTRA-COLORFUL WELCOME HERO SCREEN -->
+        <div id="welcome-hero" class="hero-card">
+            <div class="floating-emojis">
+                <span class="emoji bubble-1">🚀</span>
+                <span class="emoji bubble-2">🎨</span>
+                <span class="emoji bubble-3">⭐</span>
+            </div>
+            <h1 class="hero-title">Kids Math<br><span>Magic Planet!</span></h1>
+            <p class="hero-subtitle">Learn numbers, countdowns, and awesome tables with magical animations! 🌈✨</p>
+            
+            <button class="play-btn" onclick="enterMathPlanet()">
+                Let's Play Game! 🎮
+            </button>
+        </div>
+
+        <!-- SCREEN 2: MAIN USER-FRIENDLY MATH PLAYGROUND -->
+        <div id="math-playground-screen" class="math-card" style="display: none;">
+            <h2 class="math-title">✨ Math Wizard ✨</h2>
+            
+            <div class="action-wrapper">
+                <button class="math-btn btn-wizard" onclick="startMathWizard()">
+                    🎯 Open Magic Box
+                </button>
+            </div>
+
+            <!-- Dynamic Animated Result Area -->
+            <div id="playground-display" class="display-zone">
+                <p class="placeholder-text">Tap the Magic Box to choose a counting game! 🎉</p>
+            </div>
+            
+            <button class="back-btn" onclick="goBackToWelcome()">
+                ⬅ Go Back To Home
+            </button>
+        </div>
+
+    </div>
+
+    <!-- 🚨 FULL SCREEN KIDS COLORFUL ERROR MODAL -->
+    <div id="kids-error-modal" class="error-overlay" style="display: none;">
+        <div class="error-box">
+            <div class="error-emoji">🙈</div>
+            <h2 class="error-heading">Oopsie Daisy!</h2>
+            <p id="error-message-text" class="error-text">Aapne thodi si galti kar di champion!</p>
+            <button class="error-retry-btn" onclick="closeErrorModal()">Let's Try Again! 💖</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
